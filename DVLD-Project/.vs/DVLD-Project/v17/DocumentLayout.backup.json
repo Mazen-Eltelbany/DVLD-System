@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\DVLD-Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|d:\\projects\\dvld-project\\loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|d:\\projects\\dvld-project\\loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|d:\\projects\\dvld-project\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginFrm.cs",
+              "DocumentMoniker": "D:\\Projects\\DVLD-Project\\LoginFrm.cs",
+              "RelativeDocumentMoniker": "LoginFrm.cs",
+              "ToolTip": "D:\\Projects\\DVLD-Project\\LoginFrm.cs",
+              "RelativeToolTip": "LoginFrm.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:44:52.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginFrm.cs [Design]",
+              "DocumentMoniker": "D:\\Projects\\DVLD-Project\\LoginFrm.cs",
+              "RelativeDocumentMoniker": "LoginFrm.cs",
+              "ToolTip": "D:\\Projects\\DVLD-Project\\LoginFrm.cs [Design]",
+              "RelativeToolTip": "LoginFrm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:42:56.125Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "D:\\Projects\\DVLD-Project\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "D:\\Projects\\DVLD-Project\\Main.cs [Design]",
+              "RelativeToolTip": "Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:37:53.581Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1524,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

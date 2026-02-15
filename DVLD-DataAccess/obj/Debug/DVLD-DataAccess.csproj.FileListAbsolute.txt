@@ -1,0 +1,6 @@
+D:\Projects\DVLD-DataAccess\bin\Debug\DVLD-DataAccess.dll
+D:\Projects\DVLD-DataAccess\bin\Debug\DVLD-DataAccess.pdb
+D:\Projects\DVLD-DataAccess\obj\Debug\DVLD-DataAccess.csproj.AssemblyReference.cache
+D:\Projects\DVLD-DataAccess\obj\Debug\DVLD-DataAccess.csproj.CoreCompileInputs.cache
+D:\Projects\DVLD-DataAccess\obj\Debug\DVLD-DataAccess.dll
+D:\Projects\DVLD-DataAccess\obj\Debug\DVLD-DataAccess.pdb
