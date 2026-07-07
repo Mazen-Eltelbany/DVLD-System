@@ -7,3 +7,12 @@ D:\Projects\DVLD-Bussiness\obj\Debug\DVLD-Bussiness.csproj.CoreCompileInputs.cac
 D:\Projects\DVLD-Bussiness\obj\Debug\DVLD-Bus.692BB9BA.Up2Date
 D:\Projects\DVLD-Bussiness\obj\Debug\DVLD-Bussiness.dll
 D:\Projects\DVLD-Bussiness\obj\Debug\DVLD-Bussiness.pdb
+D:\Projects\MyDVLD-Project\DVLD-Bussiness\bin\Debug\DVLD-Bussiness.dll
+D:\Projects\MyDVLD-Project\DVLD-Bussiness\bin\Debug\DVLD-Bussiness.pdb
+D:\Projects\MyDVLD-Project\DVLD-Bussiness\bin\Debug\DVLD-DataAccess.dll
+D:\Projects\MyDVLD-Project\DVLD-Bussiness\bin\Debug\DVLD-DataAccess.pdb
+D:\Projects\MyDVLD-Project\DVLD-Bussiness\obj\Debug\DVLD-Bussiness.csproj.AssemblyReference.cache
+D:\Projects\MyDVLD-Project\DVLD-Bussiness\obj\Debug\DVLD-Bussiness.csproj.CoreCompileInputs.cache
+D:\Projects\MyDVLD-Project\DVLD-Bussiness\obj\Debug\DVLD-Bus.692BB9BA.Up2Date
+D:\Projects\MyDVLD-Project\DVLD-Bussiness\obj\Debug\DVLD-Bussiness.dll
+D:\Projects\MyDVLD-Project\DVLD-Bussiness\obj\Debug\DVLD-Bussiness.pdb

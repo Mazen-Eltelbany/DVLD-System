@@ -31,7 +31,7 @@ namespace DVLD_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -54,7 +54,7 @@ namespace DVLD_DataAccess
                     dt.Load(reader);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally
             {
                 connection.Close();
@@ -75,7 +75,7 @@ namespace DVLD_DataAccess
                 connection.Open();
                 rowsAffected = cmd.ExecuteNonQuery();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return rowsAffected > 0;
         }

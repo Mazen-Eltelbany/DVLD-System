@@ -41,7 +41,7 @@ namespace TestAppointement_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -77,7 +77,7 @@ namespace TestAppointement_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -116,7 +116,7 @@ namespace TestAppointement_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -148,7 +148,7 @@ namespace TestAppointement_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -175,7 +175,7 @@ namespace TestAppointement_DataAccess
             }
             catch (Exception ex) 
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -259,7 +259,7 @@ namespace TestAppointement_DataAccess
                     tapid = insertedid;
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return tapid;
         }
@@ -279,7 +279,7 @@ namespace TestAppointement_DataAccess
             }
             catch(Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return rowsaffected > 0;
@@ -298,7 +298,7 @@ namespace TestAppointement_DataAccess
             }
             catch(Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return rowsaffected > 0;
@@ -320,7 +320,7 @@ namespace TestAppointement_DataAccess
                     testid = insertedID;
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return testid;
         }
@@ -355,7 +355,7 @@ namespace TestAppointement_DataAccess
 
             catch (Exception ex)
             {
-                // Console.WriteLine("Error: " + ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {

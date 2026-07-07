@@ -1,14 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Projects\\MyDVLD-Project\\DVLD-Project\\",
+  "WorkspaceRootPath": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|d:\\projects\\mydvld-project\\dvld-project\\peoples\\addupdatepersonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:peoples\\addupdatepersonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|d:\\reprository\\mydvld-project\\dvld-project\\loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|d:\\projects\\mydvld-project\\dvld-project\\peoples\\addupdatepersonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:peoples\\addupdatepersonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|D:\\reprository\\MyDVLD-Project\\DVLD-Project\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|D:\\reprository\\MyDVLD-Project\\DVLD-Project\\loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|D:\\reprository\\MyDVLD-Project\\DVLD-Project\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,27 +38,50 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AddUpdatePersonForm.cs",
-              "DocumentMoniker": "D:\\Projects\\MyDVLD-Project\\DVLD-Project\\Peoples\\AddUpdatePersonForm.cs",
-              "RelativeDocumentMoniker": "Peoples\\AddUpdatePersonForm.cs",
-              "ToolTip": "D:\\Projects\\MyDVLD-Project\\DVLD-Project\\Peoples\\AddUpdatePersonForm.cs",
-              "RelativeToolTip": "Peoples\\AddUpdatePersonForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKUAAAAMAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "Main.cs",
+              "DocumentMoniker": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\Main.cs",
+              "RelativeToolTip": "Main.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAqwCgAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-15T20:23:15.726Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-07T20:30:33.728Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "AddUpdatePersonForm.cs [Design]",
-              "DocumentMoniker": "D:\\Projects\\MyDVLD-Project\\DVLD-Project\\Peoples\\AddUpdatePersonForm.cs",
-              "RelativeDocumentMoniker": "Peoples\\AddUpdatePersonForm.cs",
-              "ToolTip": "D:\\Projects\\MyDVLD-Project\\DVLD-Project\\Peoples\\AddUpdatePersonForm.cs [Design]",
-              "RelativeToolTip": "Peoples\\AddUpdatePersonForm.cs [Design]",
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\Main.cs [Design]",
+              "RelativeToolTip": "Main.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-15T20:23:15.047Z",
+              "WhenOpened": "2026-07-07T20:30:32.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginFrm.cs",
+              "DocumentMoniker": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\LoginFrm.cs",
+              "RelativeDocumentMoniker": "LoginFrm.cs",
+              "ToolTip": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\LoginFrm.cs",
+              "RelativeToolTip": "LoginFrm.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAFIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T20:30:13.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginFrm.cs [Design]",
+              "DocumentMoniker": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\LoginFrm.cs",
+              "RelativeDocumentMoniker": "LoginFrm.cs",
+              "ToolTip": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\LoginFrm.cs [Design]",
+              "RelativeToolTip": "LoginFrm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T20:30:11.869Z",
               "EditorCaption": " [Design]"
             }
           ]

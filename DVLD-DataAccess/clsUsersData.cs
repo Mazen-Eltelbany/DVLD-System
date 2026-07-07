@@ -6,11 +6,19 @@ using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
+using System.Security.Cryptography;
 namespace DVLD_DataAccess
 {
     public class clsUsersData
     {
+        private static string ComputeHashing(string input)
+        {
+            using (SHA256 sha256 = SHA256.Create()) 
+            {
+                byte[]HashBytes=sha256.ComputeHash(Encoding.UTF8.GetBytes(input));
+                return BitConverter.ToString(HashBytes).Replace("-", "").ToLower();
+            }
+        }
         public static bool FindbyID(int id, ref int personid, ref string username, ref string password, ref bool isactive)
         {
             bool isFound = false;
@@ -33,7 +41,7 @@ namespace DVLD_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return isFound;
@@ -45,6 +53,7 @@ namespace DVLD_DataAccess
             string query = @"Select * from Users where UserName=@UN and Password=@pass";
             SqlCommand cmd = new SqlCommand(query, connection);
             cmd.Parameters.AddWithValue("@UN", username);
+            password = ComputeHashing(password);
             cmd.Parameters.AddWithValue("@Pass", password);
             try
             {
@@ -60,7 +69,7 @@ namespace DVLD_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return isFound;
@@ -73,6 +82,7 @@ namespace DVLD_DataAccess
             SqlCommand cmd = new SqlCommand(query, connection);
             cmd.Parameters.AddWithValue("@PERSONID", personid);
             cmd.Parameters.AddWithValue("@USERNAME", username);
+            password= ComputeHashing(password);
             cmd.Parameters.AddWithValue("@PASSWORD", password);
             cmd.Parameters.AddWithValue("@ISACTIVE", isActive);
             try
@@ -84,7 +94,7 @@ namespace DVLD_DataAccess
                     userid = insertedid;
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return userid;
         }
@@ -96,6 +106,7 @@ namespace DVLD_DataAccess
             SqlCommand cmd = new SqlCommand(query, connection);
             cmd.Parameters.AddWithValue("@PERSONID", personid);
             cmd.Parameters.AddWithValue("@USERNAME", username);
+            password = ComputeHashing(password);
             cmd.Parameters.AddWithValue("@PASS", password);
             cmd.Parameters.AddWithValue("@ISA", isActive);
             cmd.Parameters.AddWithValue("@UID", userid);
@@ -104,7 +115,7 @@ namespace DVLD_DataAccess
                 connection.Open();
                 rowsAffected = cmd.ExecuteNonQuery();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return rowsAffected > 0;
 
@@ -121,7 +132,7 @@ namespace DVLD_DataAccess
                 connection.Open();
                 rowsAffected = cmd.ExecuteNonQuery();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return rowsAffected > 0;
         }
@@ -141,7 +152,7 @@ namespace DVLD_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.ToString());
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return isFound;
@@ -150,7 +161,7 @@ namespace DVLD_DataAccess
         {
             bool isFound = false;
             SqlConnection connection = new SqlConnection(clsDataAccessHelper.connectionstring);
-            string query = "SELECT FOUND=1 FROM Users WHERE PersonID=@ID";
+            string query = "SELECT FOUND=1 FROM Users WHERE PersonID=@ID AND ISACTIVE=1";
             SqlCommand cmd = new SqlCommand(query, connection);
             cmd.Parameters.AddWithValue("@ID", Personid);
             try
@@ -162,7 +173,7 @@ namespace DVLD_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.ToString());
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return isFound;
@@ -183,7 +194,7 @@ namespace DVLD_DataAccess
                 }
                 reader.Close();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return dt;
         }

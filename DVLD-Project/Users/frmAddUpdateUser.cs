@@ -195,5 +195,10 @@ namespace DVLD_Project
         {
 
         }
+
+        private void ucPersonInfoFilter1_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

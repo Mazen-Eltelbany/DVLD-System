@@ -134,7 +134,7 @@
             this.Controls.Add(this.txtUsername);
             this.Controls.Add(this.pb1);
             this.Name = "LoginFrm";
-            this.Text = "LoginFrm";
+            this.Text = "Login";
             this.Load += new System.EventHandler(this.LoginFrm_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pb1)).EndInit();
             this.ResumeLayout(false);

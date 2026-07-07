@@ -33,7 +33,7 @@ namespace TestsType_DataAccessLayer
             }
             catch (Exception ex) 
             {
-                Console.WriteLine(ex.ToString());
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -56,7 +56,7 @@ namespace TestsType_DataAccessLayer
                     dt.Load(reader);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally
             {
                 connection.Close();
@@ -78,7 +78,7 @@ namespace TestsType_DataAccessLayer
                 connection.Open();
                 rowsAffected = cmd.ExecuteNonQuery();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return rowsAffected > 0;
         }

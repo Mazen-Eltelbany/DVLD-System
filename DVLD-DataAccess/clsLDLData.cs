@@ -33,7 +33,7 @@ namespace LocalDrivingLicense_DataAccessLayer
             }
             catch (Exception ex) 
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -61,7 +61,7 @@ namespace LocalDrivingLicense_DataAccessLayer
             }
             catch (Exception ex) 
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -84,7 +84,7 @@ namespace LocalDrivingLicense_DataAccessLayer
                     dt.Load(reader);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return dt;
         }
@@ -101,7 +101,7 @@ namespace LocalDrivingLicense_DataAccessLayer
                 connection.Open();
                  count = (int)cmd.ExecuteScalar();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return count>0;
         }
@@ -122,7 +122,7 @@ namespace LocalDrivingLicense_DataAccessLayer
                     LDLID = insertedid;
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message) ; }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex) ; }
             finally { connection.Close(); }
             return LDLID;
         }
@@ -140,7 +140,7 @@ namespace LocalDrivingLicense_DataAccessLayer
                 connection.Open() ;
                 rowsAffected = cmd.ExecuteNonQuery();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); } finally { connection.Close(); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); } finally { connection.Close(); }
             return rowsAffected > 0;
         }
         public static bool Delete(int LDLID)
@@ -155,7 +155,7 @@ namespace LocalDrivingLicense_DataAccessLayer
                 connection.Open();
                 rowsAffected = cmd.ExecuteNonQuery();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return rowsAffected > 0;
         }
@@ -196,7 +196,7 @@ namespace LocalDrivingLicense_DataAccessLayer
 
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
 
             }
 
@@ -246,7 +246,7 @@ namespace LocalDrivingLicense_DataAccessLayer
 
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
 
             }
 
@@ -296,7 +296,7 @@ namespace LocalDrivingLicense_DataAccessLayer
 
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
 
             }
 
@@ -346,7 +346,7 @@ namespace LocalDrivingLicense_DataAccessLayer
 
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
 
             }
 

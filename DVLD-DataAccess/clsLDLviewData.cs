@@ -35,7 +35,7 @@ namespace LDL_DataAccessLayer
             }
             catch (Exception ex) 
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -58,7 +58,7 @@ namespace LDL_DataAccessLayer
                     dt.Load(reader);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally
             {
                 connection.Close();

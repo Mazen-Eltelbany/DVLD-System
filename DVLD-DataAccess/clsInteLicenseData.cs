@@ -37,7 +37,10 @@ namespace InternationalLicense_DataAccess
 
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex)
+            {
+                clsDataAccessHelper.EnterToEventLog(ex);
+            }
             finally { connection.Close(); }
             return isfound;
         }
@@ -64,7 +67,10 @@ namespace InternationalLicense_DataAccess
                     isfound = true;
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex)
+            {
+                clsDataAccessHelper.EnterToEventLog(ex);
+            }
             finally { connection.Close(); }
             return isfound;
         }
@@ -95,7 +101,7 @@ namespace InternationalLicense_DataAccess
             }
             catch(Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return ilid;
@@ -123,7 +129,7 @@ namespace InternationalLicense_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return rowsaffected > 0;
@@ -142,7 +148,7 @@ namespace InternationalLicense_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return rowsaffected > 0;
@@ -162,7 +168,7 @@ namespace InternationalLicense_DataAccess
                     dt.Load(reader);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return dt;
         }
@@ -182,7 +188,7 @@ namespace InternationalLicense_DataAccess
                     dt.Load(reader);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return dt;
         }
@@ -217,8 +223,7 @@ namespace InternationalLicense_DataAccess
 
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
-
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
 
             finally

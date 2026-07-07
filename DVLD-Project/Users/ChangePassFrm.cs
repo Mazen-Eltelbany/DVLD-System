@@ -5,6 +5,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -19,9 +20,24 @@ namespace DVLD_Project
             InitializeComponent();
             this._UserID = userid;
         }
-
+        private string _ComputeHashing(string input)
+        {
+            using (SHA256 sha256 = SHA256.Create())
+            {
+                byte[] HashBytes = sha256.ComputeHash(Encoding.UTF8.GetBytes(input));
+                return BitConverter.ToString(HashBytes).Replace("-", "").ToLower();
+            }
+        }
         private void ChangePassFrm_Load(object sender, EventArgs e)
         {
+            _User = clsUsers.FindbyID(_UserID);
+
+            if (_User == null)
+            {
+                MessageBox.Show("User not found");
+                this.Close();
+                return;
+            }
             ucUserInfo1._LoadData(_UserID); 
             txtConfirmPass.UseSystemPasswordChar = true;
             txtnp.UseSystemPasswordChar = true;
@@ -29,7 +45,7 @@ namespace DVLD_Project
         }
         private bool CheckCurrentPass()
         {
-            return _User.Password == cptxt.Text;
+            return _User.Password == _ComputeHashing(cptxt.Text);
         }
         private bool ConfirmationPass()
         {

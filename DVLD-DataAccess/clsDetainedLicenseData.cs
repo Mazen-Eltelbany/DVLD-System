@@ -35,7 +35,10 @@ namespace DetainedLicense_DataAccess
                     isfound = true;
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex)
+            {
+                clsDataAccessHelper.EnterToEventLog(ex);
+            }
             finally { connection.Close(); }
             return isfound;
         }
@@ -63,7 +66,7 @@ namespace DetainedLicense_DataAccess
                     isfound = true;
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return isfound;
         }
@@ -89,7 +92,7 @@ namespace DetainedLicense_DataAccess
             }
             catch(Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return detainid;
@@ -112,7 +115,7 @@ namespace DetainedLicense_DataAccess
             }
             catch(Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return rowsAffected>0;
@@ -131,7 +134,7 @@ namespace DetainedLicense_DataAccess
             }
             catch(Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return rowsAffected>0;
@@ -154,7 +157,7 @@ namespace DetainedLicense_DataAccess
             }
             catch(Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return isdetain;
@@ -185,7 +188,7 @@ namespace DetainedLicense_DataAccess
             }
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
                 return false;
             }
 
@@ -211,7 +214,7 @@ namespace DetainedLicense_DataAccess
                     dt.Load(reader);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return dt;
         }

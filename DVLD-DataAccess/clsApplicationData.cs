@@ -41,7 +41,7 @@ namespace Applications_DataAccessLayer
             }
             catch (Exception ex)
             {
-                Console.WriteLine("Error in clsAppDataAccess.Find: " + ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -65,7 +65,7 @@ namespace Applications_DataAccessLayer
                     dt.Load(reader);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return dt;
         }
@@ -91,7 +91,7 @@ namespace Applications_DataAccessLayer
                     appid = insertedid;
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message ); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return appid;
         }
@@ -118,7 +118,7 @@ namespace Applications_DataAccessLayer
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message ); 
+                clsDataAccessHelper.EnterToEventLog(ex); 
             }
             finally { connection.Close(); }
             return rowsAffected > 0;
@@ -137,7 +137,7 @@ namespace Applications_DataAccessLayer
             }
             catch(Exception ex)
             {
-                Console.WriteLine(ex.Message );
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return rowsAffected > 0;
@@ -160,7 +160,7 @@ namespace Applications_DataAccessLayer
             catch (Exception ex)
             {
 
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
                 return false;
             }
             finally { connection.Close(); }
@@ -190,7 +190,7 @@ namespace Applications_DataAccessLayer
             }
             catch (Exception ex)
             {
-                return activeappid;
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return activeappid;
@@ -228,8 +228,7 @@ namespace Applications_DataAccessLayer
             }
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
-                return ActiveApplicationID;
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -265,7 +264,7 @@ namespace Applications_DataAccessLayer
             }
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
                 return false;
             }
 

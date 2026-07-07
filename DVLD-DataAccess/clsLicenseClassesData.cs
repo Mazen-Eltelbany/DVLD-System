@@ -39,7 +39,7 @@ namespace LicenseClasses_AccessLayer
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -74,7 +74,7 @@ namespace LicenseClasses_AccessLayer
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally
             {
@@ -101,7 +101,7 @@ namespace LicenseClasses_AccessLayer
             }
             catch (Exception ex) 
             {
-                Console.WriteLine (ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return dt;

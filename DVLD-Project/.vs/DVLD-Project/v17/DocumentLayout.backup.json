@@ -1,18 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Projects\\DVLD-Project\\",
+  "WorkspaceRootPath": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|d:\\projects\\dvld-project\\loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|d:\\projects\\dvld-project\\loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|d:\\reprository\\mydvld-project\\dvld-project\\loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|d:\\projects\\dvld-project\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|D:\\reprository\\MyDVLD-Project\\DVLD-Project\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|D:\\reprository\\MyDVLD-Project\\DVLD-Project\\loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:loginfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|D:\\reprository\\MyDVLD-Project\\DVLD-Project\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E18C3702-74F0-4EF7-BBDD-2C0418ED6368}|DVLD-Project.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,39 +38,50 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "LoginFrm.cs",
-              "DocumentMoniker": "D:\\Projects\\DVLD-Project\\LoginFrm.cs",
-              "RelativeDocumentMoniker": "LoginFrm.cs",
-              "ToolTip": "D:\\Projects\\DVLD-Project\\LoginFrm.cs",
-              "RelativeToolTip": "LoginFrm.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAcwCQAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "Main.cs",
+              "DocumentMoniker": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\Main.cs",
+              "RelativeToolTip": "Main.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAqwCgAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-14T15:44:52.587Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-07T20:30:33.728Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "LoginFrm.cs [Design]",
-              "DocumentMoniker": "D:\\Projects\\DVLD-Project\\LoginFrm.cs",
-              "RelativeDocumentMoniker": "LoginFrm.cs",
-              "ToolTip": "D:\\Projects\\DVLD-Project\\LoginFrm.cs [Design]",
-              "RelativeToolTip": "LoginFrm.cs [Design]",
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\Main.cs [Design]",
+              "RelativeToolTip": "Main.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-14T15:42:56.125Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-07-07T20:30:32.451Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Main.cs [Design]",
-              "DocumentMoniker": "D:\\Projects\\DVLD-Project\\Main.cs",
-              "RelativeDocumentMoniker": "Main.cs",
-              "ToolTip": "D:\\Projects\\DVLD-Project\\Main.cs [Design]",
-              "RelativeToolTip": "Main.cs [Design]",
+              "Title": "LoginFrm.cs",
+              "DocumentMoniker": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\LoginFrm.cs",
+              "RelativeDocumentMoniker": "LoginFrm.cs",
+              "ToolTip": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\LoginFrm.cs",
+              "RelativeToolTip": "LoginFrm.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAFIAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-14T15:37:53.581Z",
+              "WhenOpened": "2026-07-07T20:30:13.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginFrm.cs [Design]",
+              "DocumentMoniker": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\LoginFrm.cs",
+              "RelativeDocumentMoniker": "LoginFrm.cs",
+              "ToolTip": "D:\\reprository\\MyDVLD-Project\\DVLD-Project\\LoginFrm.cs [Design]",
+              "RelativeToolTip": "LoginFrm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T20:30:11.869Z",
               "EditorCaption": " [Design]"
             }
           ]

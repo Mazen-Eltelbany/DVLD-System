@@ -31,6 +31,7 @@
             this.components = new System.ComponentModel.Container();
             this.tbcontrol = new System.Windows.Forms.TabControl();
             this.tbPersonalinfo = new System.Windows.Forms.TabPage();
+            this.ucPersonInfoFilter1 = new DVLD_Project.Peoples.UCPersonInfoFilter();
             this.btnNext = new System.Windows.Forms.Button();
             this.Logininfotb = new System.Windows.Forms.TabPage();
             this.lbID = new System.Windows.Forms.Label();
@@ -46,7 +47,6 @@
             this.btnSave = new System.Windows.Forms.Button();
             this.btnClose = new System.Windows.Forms.Button();
             this.ep1 = new System.Windows.Forms.ErrorProvider(this.components);
-            this.ucPersonInfoFilter1 = new DVLD_Project.Peoples.UCPersonInfoFilter();
             this.tbcontrol.SuspendLayout();
             this.tbPersonalinfo.SuspendLayout();
             this.Logininfotb.SuspendLayout();
@@ -74,6 +74,16 @@
             this.tbPersonalinfo.TabIndex = 0;
             this.tbPersonalinfo.Text = "Personal Info";
             this.tbPersonalinfo.UseVisualStyleBackColor = true;
+            // 
+            // ucPersonInfoFilter1
+            // 
+            this.ucPersonInfoFilter1.FilterEnabled = true;
+            this.ucPersonInfoFilter1.Location = new System.Drawing.Point(3, 2);
+            this.ucPersonInfoFilter1.Name = "ucPersonInfoFilter1";
+            this.ucPersonInfoFilter1.ShowAddPerson = true;
+            this.ucPersonInfoFilter1.Size = new System.Drawing.Size(901, 390);
+            this.ucPersonInfoFilter1.TabIndex = 4;
+            this.ucPersonInfoFilter1.Load += new System.EventHandler(this.ucPersonInfoFilter1_Load);
             // 
             // btnNext
             // 
@@ -225,15 +235,6 @@
             // ep1
             // 
             this.ep1.ContainerControl = this;
-            // 
-            // ucPersonInfoFilter1
-            // 
-            this.ucPersonInfoFilter1.FilterEnabled = true;
-            this.ucPersonInfoFilter1.Location = new System.Drawing.Point(3, 2);
-            this.ucPersonInfoFilter1.Name = "ucPersonInfoFilter1";
-            this.ucPersonInfoFilter1.ShowAddPerson = true;
-            this.ucPersonInfoFilter1.Size = new System.Drawing.Size(901, 390);
-            this.ucPersonInfoFilter1.TabIndex = 4;
             // 
             // frmAddUpdateUser
             // 

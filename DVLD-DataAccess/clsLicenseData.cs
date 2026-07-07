@@ -38,7 +38,7 @@ namespace License_DataAccess
                     cuid = Convert.ToInt32(reader["CreatedByUserID"]);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return isfound;
         }
@@ -68,7 +68,7 @@ namespace License_DataAccess
                     cuid = Convert.ToInt32(reader["CreatedByUserID"]);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return isfound;
         }
@@ -97,7 +97,7 @@ namespace License_DataAccess
                     lid = inesrtedid;
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return lid;
         }
@@ -123,7 +123,7 @@ namespace License_DataAccess
                 connection.Open();
                 rowsAffected= cmd.ExecuteNonQuery();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return rowsAffected>0;
         }
@@ -139,7 +139,7 @@ namespace License_DataAccess
                 connection.Open();
                 rowsAffected= cmd.ExecuteNonQuery();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return rowsAffected>0;
         }
@@ -161,7 +161,7 @@ namespace License_DataAccess
             }
             catch(Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return dt;
@@ -234,7 +234,7 @@ namespace License_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return isfound;
@@ -273,7 +273,7 @@ namespace License_DataAccess
 
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
 
             }
 
@@ -310,7 +310,7 @@ namespace License_DataAccess
             }
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
                 return false;
             }
 

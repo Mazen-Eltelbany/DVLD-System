@@ -30,7 +30,7 @@ namespace Test_DataAccessLayer
                     cuid = Convert.ToInt32(reader["CreatedByUserID"]);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return isfound;
         }
@@ -54,7 +54,7 @@ namespace Test_DataAccessLayer
                     cuid = Convert.ToInt32(reader["CreatedByUserID"]);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return isfound;
         }
@@ -80,7 +80,7 @@ namespace Test_DataAccessLayer
                     testid = insertedid;
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return testid;
         }
@@ -100,7 +100,7 @@ namespace Test_DataAccessLayer
                 connection.Open ();
                 rowsAffected = cmd.ExecuteNonQuery();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message);}
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex);}
             finally { connection.Close(); }
             return rowsAffected > 0;
         }
@@ -116,7 +116,7 @@ namespace Test_DataAccessLayer
                 connection.Open();
                 rowsAffected = cmd.ExecuteNonQuery();
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message);}
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex);}
             finally { connection.Close(); }
             return rowsAffected > 0;
         }
@@ -150,8 +150,7 @@ namespace Test_DataAccessLayer
 
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
-
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
 
             finally
@@ -225,7 +224,7 @@ namespace Test_DataAccessLayer
             }
             catch (Exception ex)
             {
-                //Console.WriteLine("Error: " + ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
                 isFound = false;
             }
             finally

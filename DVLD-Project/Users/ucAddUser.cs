@@ -177,7 +177,7 @@ namespace DVLD_Project
 
         private void llbSetImage_LinkClicked_1(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            ofd.Filter = "Image Files|*.jpg;*.jpeg;*.png;*.bmp";
+           ofd.Filter = "Image Files|*.jpg;*.jpeg;*.png;*.bmp";
             if (ofd.ShowDialog() == DialogResult.OK)
             {
                 ImagePath = ofd.FileName;

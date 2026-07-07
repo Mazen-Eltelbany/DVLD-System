@@ -30,7 +30,10 @@ namespace DVLD_DataAccess
                     CreatedDate = (DateTime)reader["CreatedDate"];
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex)
+            {
+                clsDataAccessHelper.EnterToEventLog(ex);
+            }
             finally { connection.Close(); }
             return isfound;
         }
@@ -53,7 +56,7 @@ namespace DVLD_DataAccess
                     CreatedDate = (DateTime)reader["CreatedDate"];
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return isfound;
         }
@@ -75,7 +78,7 @@ namespace DVLD_DataAccess
                     driverid = insertedid;
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return driverid;
         }
@@ -93,8 +96,8 @@ namespace DVLD_DataAccess
             {
                 connection.Open();
                 rowsAffected = cmd.ExecuteNonQuery();
-            }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            }   
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return rowsAffected > 0;
         }
@@ -114,7 +117,7 @@ namespace DVLD_DataAccess
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.Message);
+                clsDataAccessHelper.EnterToEventLog(ex);
             }
             finally { connection.Close(); }
             return false;
@@ -134,7 +137,7 @@ namespace DVLD_DataAccess
                     dt.Load(reader);
                 }
             }
-            catch (Exception ex) { Console.WriteLine(ex.Message); }
+            catch (Exception ex) { clsDataAccessHelper.EnterToEventLog(ex); }
             finally { connection.Close(); }
             return dt;
         }
