@@ -61,7 +61,7 @@ The main window provides quick access to the core modules of the system — Appl
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/DVLD-System.git
+   git clone https://github.com/Mazen-Eltelbany/DVLD-System.git
    ```
 2. Restore the database using the provided `.bak` file (if included) in SQL Server Management Studio.
 3. Update the connection string in `App.config` to point to your SQL Server instance.

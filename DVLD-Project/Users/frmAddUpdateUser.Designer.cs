@@ -129,16 +129,20 @@
             // 
             this.txtConfirmPass.Location = new System.Drawing.Point(224, 210);
             this.txtConfirmPass.Name = "txtConfirmPass";
+            this.txtConfirmPass.PasswordChar = '*';
             this.txtConfirmPass.Size = new System.Drawing.Size(138, 22);
             this.txtConfirmPass.TabIndex = 8;
+            this.txtConfirmPass.UseSystemPasswordChar = true;
             this.txtConfirmPass.Validating += new System.ComponentModel.CancelEventHandler(this.txtConfirmPass_Validating);
             // 
             // txtPassword
             // 
             this.txtPassword.Location = new System.Drawing.Point(224, 171);
             this.txtPassword.Name = "txtPassword";
+            this.txtPassword.PasswordChar = '*';
             this.txtPassword.Size = new System.Drawing.Size(138, 22);
             this.txtPassword.TabIndex = 7;
+            this.txtPassword.UseSystemPasswordChar = true;
             // 
             // txtUserName
             // 
